@@ -9,7 +9,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="is-loading">
+  <div class="loading-overlay" id="loading-overlay" role="status" aria-live="polite" aria-label="Loading animation frames">
+    <div class="loading-shell">
+      <div class="loading-ring" id="loading-ring" style="--progress: 0deg;">
+        <span class="bmw-logo loading-logo" aria-hidden="true"></span>
+      </div>
+      <p class="loading-text"><span id="loading-percent">0%</span> Loading BMW Experience</p>
+    </div>
+  </div>
+
   <header class="top-bar">
     <a class="brand" href="#hero" aria-label="BMW home">
       <span class="bmw-logo" aria-hidden="true"></span>
