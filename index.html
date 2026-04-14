@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW | Sheer Driving Pleasure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <a class="brand" href="#hero" aria-label="BMW home">
+      <span class="bmw-logo" aria-hidden="true"></span>
+      <span>BMW</span>
+    </a>
+    <nav class="menu">
+      <a href="#about">About</a>
+      <a href="#models">Models</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-sticky">
+        <canvas id="sequence-canvas" aria-label="BMW animation sequence"></canvas>
+      </div>
+    </section>
+
+    <section class="panel panel-about" id="about">
+      <div class="panel-content wide">
+        <div class="section-head">
+          <span class="bmw-logo" aria-hidden="true"></span>
+          <h2>BMW Brand Presence</h2>
+        </div>
+        <p>
+          Bayerische Motoren Werke (BMW) is a global premium automotive brand recognized for precision engineering,
+          performance-led design, and advanced mobility technologies. The lineup combines sport dynamics with luxury
+          comfort, from executive sedans to electrified performance vehicles.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel panel-models" id="models">
+      <div class="panel-content wide">
+        <div class="section-head">
+          <span class="bmw-logo" aria-hidden="true"></span>
+          <h2>Signature BMW Series</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="bmw-logo small" aria-hidden="true"></span>
+            <h3>3 Series</h3>
+            <p>Sport sedan benchmark with balanced dynamics, premium cockpit design, and daily usability.</p>
+          </article>
+          <article class="card">
+            <span class="bmw-logo small" aria-hidden="true"></span>
+            <h3>5 Series</h3>
+            <p>Executive performance with refined comfort, advanced driver systems, and long-distance confidence.</p>
+          </article>
+          <article class="card">
+            <span class="bmw-logo small" aria-hidden="true"></span>
+            <h3>X Series</h3>
+            <p>Luxury SUVs combining elevated seating, intelligent xDrive traction, and robust road presence.</p>
+          </article>
+          <article class="card">
+            <span class="bmw-logo small" aria-hidden="true"></span>
+            <h3>BMW i</h3>
+            <p>Electric mobility focused on high efficiency, connected services, and progressive architecture.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel panel-engineering" id="engineering">
+      <div class="panel-content wide">
+        <div class="section-head">
+          <span class="bmw-logo" aria-hidden="true"></span>
+          <h2>Performance Engineering</h2>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <p class="value">4.0s</p>
+            <p class="label">0-100 km/h (selected M Performance trims)</p>
+          </div>
+          <div class="stat">
+            <p class="value">xDrive</p>
+            <p class="label">Intelligent all-wheel-drive control</p>
+          </div>
+          <div class="stat">
+            <p class="value">iDrive</p>
+            <p class="label">Connected digital cockpit ecosystem</p>
+          </div>
+          <div class="stat">
+            <p class="value">M DNA</p>
+            <p class="label">Track-inspired chassis and braking dynamics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel panel-contact" id="contact">
+      <div class="panel-content wide">
+        <div class="section-head">
+          <span class="bmw-logo" aria-hidden="true"></span>
+          <h2>BMW Professional Overview</h2>
+        </div>
+        <p>
+          BMW continues to expand electrification, software-defined vehicle capabilities, and sustainability initiatives
+          across production and supply chains. This campaign layout is designed to present a premium digital showroom
+          with cinematic scrolling, consistent branding, and clear product communication.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="bmw-logo small" aria-hidden="true"></span>
+    <p>BMW Advertisement Experience</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
